@@ -80,7 +80,7 @@
       "body-parser": "2.4.0"
     },
     "prisma": {
-      "mysql2": "3.24.6"
+      "mysql2": "3.25.0"
     },
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "5.4.3"
